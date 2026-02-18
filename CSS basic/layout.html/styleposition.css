@@ -1,0 +1,30 @@
+/*
+static
+relative
+    LTRB  left: 0;
+    top: 0;
+absolute   
+     LTRB  , Relative     
+fixed
+sticky
+*/
+.main{
+   
+}
+.Box1{
+    position: fixed;
+    top: 200px;
+    right: 200px;     
+    
+    /*position: absolute;
+    /*top: 0;  bottom: 0;
+    right: 0;
+    left: 100px;*/                                             
+    
+}
+.Box2{
+
+}
+.Box3{
+
+}

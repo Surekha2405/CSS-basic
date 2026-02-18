@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<style>
+    /*h1{
+        color: green;
+    }
+    p{
+        color: violet;
+    }
+    h3{
+        color: red;
+    }*/
+    /*h1,h3,.box{
+        color: green;
+    }*/
+    .box > p{  /*child selector*/
+        color: red;
+
+    }
+    .box + p{   /*?*/
+        color: pink;
+    }
+    .box [class]{
+        background: gray;
+    }
+    div[id]{
+        background: pink;
+    }
+    div[class="box"]{
+        background: rebeccapurple;
+    }
+    .txt{
+        color: rgb(77, 142, 199);
+    }
+    a[title="link1"]{
+        color: orange;
+    }
+    a[href="flow.jpg"]{
+        color: red;
+    }
+
+</style>
+<body>
+    <h1>
+        More selectors in CSS
+    </h1>
+    <div class="box">
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit..
+    </p>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit..
+    </p>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit..
+    </p>
+    </div>
+        <div class="inner txt">
+            <p class="box">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit, officiis.</p>
+            <p class="box">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit, officiis.</p>
+            <p class="box">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit, officiis.</p>
+        </div>
+    <div id="first">Let's begin stay positive</div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, magnam.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, magnam.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, magnam.</p>
+    <a href="#" title="link1">Link-1</a>
+    <a href="#" title="link2">Link-2</a>
+    <a href="#" title="link3">Link-3</a>
+    <a href="flow9.jpg" title="link4">Link-4</a>
+    <a href="#" title="link5">Link-5</a>
+</body>
+</html>
